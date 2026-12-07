@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phoenix Engravers | Custom Woodworking</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#111;color:#eee;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#090909;border-bottom:1px solid #333}
+.logo{font-size:23px;font-weight:bold;letter-spacing:2px}
+.logo span{color:#b88752}
+nav a{color:#ddd;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{min-height:540px;padding:90px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#090909 15%,#17130fd9 65%,#17130f88),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1400') center/cover}
+.hero-content{max-width:650px}
+.tag{color:#c18b56;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(42px,7vw,76px);margin:20px 0;line-height:1.05}
+h1 span{color:#c18b56}
+.hero p{color:#ccc;line-height:1.8;max-width:520px}
+.btn{display:inline-block;background:#a87343;color:white;text-decoration:none;padding:15px 24px;margin-top:28px;font-weight:bold;border-radius:3px}
+.btn:hover{background:#c18b56}
+section{padding:75px 8%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:34px;margin-bottom:12px}
+.section-title p{color:#aaa}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px}
+.product{background:#1c1c1c;border:1px solid #333;padding-bottom:22px}
+.product-art{height:190px;background:linear-gradient(135deg,#68482f,#211811 65%,#a47b50);display:flex;align-items:center;justify-content:center;font-size:50px}
+.product:nth-child(2) .product-art{background:linear-gradient(135deg,#36271d,#98734b)}
+.product:nth-child(3) .product-art{background:linear-gradient(135deg,#171717,#76543a)}
+.product-info{padding:20px}
+.product h3{font-size:20px;margin-bottom:10px}
+.product p{color:#aaa;line-height:1.6;font-size:14px}
+.price{color:#c18b56;font-weight:bold;margin-top:15px}
+.about{background:#1b1916;text-align:center}
+.about p{max-width:720px;margin:auto;color:#bbb;line-height:1.9}
+.custom{background:#141414;text-align:center}
+.custom p{color:#aaa;line-height:1.8;max-width:650px;margin:auto}
+.contact{background:#211b15;text-align:center}
+.contact p{color:#ccc;line-height:1.8}
+footer{padding:30px;text-align:center;background:#080808;color:#888;font-size:13px}
+footer span{color:#c18b56}
+@media(max-width:650px){
+header{flex-direction:column;gap:16px}
+nav a{margin:0 7px;font-size:12px}
+.hero{min-height:480px;padding:65px 7%}
+section{padding:60px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">PHOENIX <span>ENGRAVERS</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">HANDCRAFTED • CUSTOM • ORIGINAL</div>
+<h1>BUILT BY HAND.<br><span>MADE TO LAST.</span></h1>
+<p>Unique live-edge furniture and custom laser-engraved creations. Every piece has its own character. Every detail matters.</p>
+<a class="btn" href="#shop">EXPLORE OUR WORK</a>
+</div>
+</div>
+
+<section id="shop">
+<div class="section-title">
+<h2>Our Collection</h2>
+<p>Custom craftsmanship. One-of-a-kind designs.</p>
+</div>
+<div class="products">
+<div class="product">
+<div class="product-art">🪵</div>
+<div class="product-info">
+<h3>Live Edge Coffee Tables</h3>
+<p>Natural wood slabs transformed into beautiful furniture.</p>
+<div class="price">Starting at $250</div>
+</div>
+</div>
+<div class="product">
+<div class="product-art">🪑</div>
+<div class="product-info">
+<h3>Custom End Tables</h3>
+<p>Unique accent furniture designed for your space.</p>
+<div class="price">Starting at $100</div>
+</div>
+</div>
+<div class="product">
+<div class="product-art">✦</div>
+<div class="product-info">
+<h3>Engraved Wood Creations</h3>
+<p>Personalized signs, gifts, decorations and more.</p>
+<div class="price">Starting at $15</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="section-title">
+<h2>Our Story</h2>
+<p>Craftsmanship with character.</p>
+</div>
+<p>Phoenix Engravers is built around creativity, craftsmanship, and the beauty of natural wood. We create custom furniture and personalized engraved products with attention to every detail. Our goal is to make pieces worth keeping for years.</p>
+</section>
+
+<section class="custom">
+<div class="section-title">
+<h2>Have an Idea?</h2>
+<p>Let's bring it to life.</p>
+</div>
+<p>Looking for a custom table, personalized sign, or a unique engraved gift? Tell us what you have in mind and let's discuss your project.</p>
+<a class="btn" href="#contact">REQUEST A CUSTOM ORDER</a>
+</section>
+
+<section class="contact" id="contact">
+<div class="section-title">
+<h2>Get In Touch</h2>
+<p>Let's create something unique.</p>
+</div>
+<p>Interested in a product or custom project?</p>
+<a class="btn" href="mailto:YOUR_EMAIL@example.com?subject=Phoenix%20Engravers%20Inquiry">CONTACT US</a>
+</section>
+
+<footer>
+<p>© 2026 <span>PHOENIX ENGRAVERS</span>. All rights reserved.</p>
+<p>Handcrafted with purpose.</p>
+</footer>
+
+</body>
+</html>
